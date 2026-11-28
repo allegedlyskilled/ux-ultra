@@ -153,6 +153,13 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 - Source: user correction
 - Check: after adding anything to a hero, compare its height at 1440px with the height before the change.
 
+### 2026-11-28: listing cards built without the data's photos and tags
+- Seen: cards and detail pages for a listings product were built from a hand-picked subset of the data's fields. The source had a photo and short tags for each item, but the cards came out as text only, and the user had to say the mockups were missing images and chips.
+- Rule: before building cards or detail views from data, list every field a visitor would see in the source (photo, tags, price, rating, status) and either show it or say in the hand-back why not. Snapshots taken for sample data include those fields. Give the no-photo case its own quiet state; never fill it with a stock or made-up image.
+- Why: a discovery product without its photos and tags looks unfinished, however well the rest works.
+- Source: user correction
+- Check: compare the card's fields with the source record's columns before the first screenshot.
+
 ### 2026-11-18: an overlay that misses the bar it sits on
 - Seen: a phone sheet was offset by the height of a nearby spacer instead of the bottom bar's real height, which left a strip of page showing between the sheet and the bar.
 - Rule: offset an overlay by the measured height of the element it meets, not by a nearby spacer or a guess. Write the sum the height is made of in a comment.
