@@ -71,6 +71,12 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 - Source: user correction
 - Check: open the mockup at the user's likely screen width and confirm body text renders at 15 to 16px.
 
+### 2026-11-28: the checklist became the design
+- Seen: across several rounds the agent used this skill's rules (legible rows, safe patterns, spacing and target sizes) to generate layouts. Each round converged on a tidy, generic app, and the user said the prototypes felt "so uncreative" and that this skill "may be impeding".
+- Rule: generate the concept first from the subject's own world (its place, materials, rituals) and take a real swing; this skill's rules are the quality pass applied after a concept is picked. When a user calls rounds uncreative, the next round shows two or three bold concepts, not refinements.
+- Source: user correction
+- Check: before sending, ask whether a competitor could ship this layout unchanged. If yes, it's a refinement, not a concept.
+
 ### 2026-11-28: the user's word for a component is the spec
 - Seen: the user asked about the "card" (tap the entire card, actions on the card), and the agent kept drawing list rows inside one shared container. The user had to point out "you went with rows not cards".
 - Rule: when the user names a component ("card", "sheet", "tab"), build that component, even when a variant they liked looked different. If the two conflict, ask.
