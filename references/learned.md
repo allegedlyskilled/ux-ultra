@@ -79,9 +79,16 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 
 ### 2026-11-28: "intelligent" with nothing intelligent on screen
 - Seen: the brief asked for intelligent planning, and every mockup showed layouts and listings but no sign the product understood the user. The user said they weren't "feeling any intelligence" in the designs.
-- Rule: when a product promises intelligence, the mockup shows it working with the user's context: a suggestion that names its reason (distance, timing, who's going, what's open), a warning it noticed (a clash, a closing time, a long drive), and a way to ask in plain words. Each reason must come from real data the product has, computed in the mockup, not invented.
+- Rule: when a product promises intelligence, the mockup shows it working with the user's context: a suggestion that names its reason (distance, timing, who's going, what's open), a warning it noticed (a clash, a closing time, a long drive), and work done for the user (a gap filled, a list ordered by fit). Each reason must come from real data the product has, computed in the mockup, not invented.
+- Don't reach for a chat or "ask AI" input box as the sign of intelligence. The user asked "why does intelligence always mean add random input box?" A box hands the thinking back to the user. Let the existing search accept plain language instead, and put the intelligence into what the product does unasked.
+- Source: user correction (twice)
+- Check: point to three places on the first screen where the product says something it could only know about this user, right now. None of them may be an input box.
+
+### 2026-11-28: a highlighted item that breaks the list's alignment
+- Seen: a suggested item inside a list was wrapped in its own padded box, so its thumbnail and text started further in than the items around it. The user said it looked pushed in and out of place.
+- Rule: a highlighted or inserted item keeps the list's columns (same thumbnail edge, same text edge, same vertical rhythm). Set it apart with surface, border or colour. If it needs a box, extend the box outward with negative margins so its contents stay aligned.
 - Source: user correction
-- Check: point to three places on the first screen where the product says something it could only know about this user, right now.
+- Check: draw a vertical line down the thumbnail edge and the text edge of the list; every row, highlighted or not, touches both.
 
 ### 2026-11-28: meaning carried only by an outline
 - Seen: free time in a plan timeline was drawn as dashed outlined boxes with little or no text. The user asked whether they were meant to suggest filling the slot and called the UX confusing.
