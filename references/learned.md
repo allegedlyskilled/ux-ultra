@@ -48,6 +48,7 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 - Why: at real volume the page becomes an endless scroll.
 - Source: user correction
 - Check: render the view with the real item count, or a fixture of the same size, and count the screens of scrolling it takes.
+- Seen again: 2026-11-28, a home-screen list mockup was sent with no answer for hundreds of items.
 
 ### 2026-11-17: handing back work nobody looked at
 - Seen: the agent repeatedly ended with "published without previewing", "I haven't checked light mode" or "I haven't looked at desktop", and the user found the breakage from a screenshot. This happened on mockups and artifacts as well as app code.
@@ -61,6 +62,13 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 - Rule: "mobile-first" here means a lot of the traffic is expected from mobile browsers and apps, so the phone experience has to be excellent. It doesn't make desktop secondary: desktop design is just as important. Design both layouts on purpose in the same round. Never ship a phone layout stretched out to desktop, or a desktop layout squeezed onto a phone.
 - Source: user correction, and the user's own definition (2026-11-17)
 - Check: a desktop screenshot accompanies every phone screenshot.
+- Seen again: 2026-11-28, two rounds of phone-only mockups for a responsive website; the user had to say "this is a website and it must be responsive".
+
+### 2026-11-28: a card drawn without what it does
+- Seen: a list-card style was proposed as a still. The user asked what tapping the whole card does, what other actions it has besides add, and where the site's menu was.
+- Rule: every card or row mockup shows its tap destination (the detail view it opens, at both widths), its full action set (primary, secondary and overflow, plus the touch gesture if any) and the states it can be in (default, added, saved, no photo). Every screen mockup includes the site's navigation.
+- Source: user correction
+- Check: for each card in a mockup, point to the frame that shows what a tap on it opens.
 
 ### 2026-11-17: the component looks fine, the view doesn't
 - Seen: the agent fixed one component and checked only that component. The user then found that "the top is a jumbled mess", the header was pushed down by a thick button, a footer label clashed with a floating action bar, or the result didn't "look good in full view".
