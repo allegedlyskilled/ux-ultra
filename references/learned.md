@@ -160,6 +160,12 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 - Source: user correction
 - Check: compare the card's fields with the source record's columns before the first screenshot.
 
+### 2026-11-28: mockups that ignore the device theme
+- Seen: the product follows the device's light/dark setting, but a round of mockups was drawn light-only. The user, on a dark-mode phone, opened the link and got light, so they weren't judging the theme they actually use.
+- Rule: when the product follows the device theme, mockup pages follow it too (`prefers-color-scheme`), with both themes designed. Ask which theme the reviewer's device uses and design that one first.
+- Source: user correction
+- Check: open the mockup with the emulated colour scheme set to dark and to light before sending the link.
+
 ### 2026-11-18: an overlay that misses the bar it sits on
 - Seen: a phone sheet was offset by the height of a nearby spacer instead of the bottom bar's real height, which left a strip of page showing between the sheet and the bar.
 - Rule: offset an overlay by the measured height of the element it meets, not by a nearby spacer or a guess. Write the sum the height is made of in a comment.
