@@ -63,6 +63,19 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 - Source: user correction, and the user's own definition (2026-11-17)
 - Check: a desktop screenshot accompanies every phone screenshot.
 - Seen again: 2026-11-28, two rounds of phone-only mockups for a responsive website; the user had to say "this is a website and it must be responsive".
+- Seen again: 2026-11-28, the desktop version was the phone layout widened (small thumbnails and thin rows in two columns, empty bands) and the user called it "absolutely terrible". Design desktop from its own grid: what the extra width is for (bigger photos, inline actions, a real headline moment), not more of the phone layout.
+
+### 2026-11-28: judging a desktop mockup shown at reduced zoom
+- Seen: desktop frames were drawn at 1440 and shown scaled to about 60% so they fit beside the notes. On the user's screen the text came out tiny and the layout looked weaker than it was meant to.
+- Rule: show desktop mockups at 100%, in a horizontally scrolling box if needed. A scaled-down frame is only for an overview, and it's labelled as one.
+- Source: user correction
+- Check: open the mockup at the user's likely screen width and confirm body text renders at 15 to 16px.
+
+### 2026-11-28: the user's word for a component is the spec
+- Seen: the user asked about the "card" (tap the entire card, actions on the card), and the agent kept drawing list rows inside one shared container. The user had to point out "you went with rows not cards".
+- Rule: when the user names a component ("card", "sheet", "tab"), build that component, even when a variant they liked looked different. If the two conflict, ask.
+- Source: user correction
+- Check: reread the user's last message for component names and match each one in the next mockup.
 
 ### 2026-11-28: a card drawn without what it does
 - Seen: a list-card style was proposed as a still. The user asked what tapping the whole card does, what other actions it has besides add, and where the site's menu was.
