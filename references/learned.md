@@ -77,6 +77,12 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 - Source: user correction
 - Check: before sending, ask whether a competitor could ship this layout unchanged. If yes, it's a refinement, not a concept.
 
+### 2026-11-28: "intelligent" with nothing intelligent on screen
+- Seen: the brief asked for intelligent planning, and every mockup showed layouts and listings but no sign the product understood the user. The user said they weren't "feeling any intelligence" in the designs.
+- Rule: when a product promises intelligence, the mockup shows it working with the user's context: a suggestion that names its reason (distance, timing, who's going, what's open), a warning it noticed (a clash, a closing time, a long drive), and a way to ask in plain words. Each reason must come from real data the product has, computed in the mockup, not invented.
+- Source: user correction
+- Check: point to three places on the first screen where the product says something it could only know about this user, right now.
+
 ### 2026-11-28: meaning carried only by an outline
 - Seen: free time in a plan timeline was drawn as dashed outlined boxes with little or no text. The user asked whether they were meant to suggest filling the slot and called the UX confusing.
 - Rule: an empty or suggested slot is a labelled action ("Free 4:30 to 5:35, find something"), never style alone (dashed, outlined, tinted). Metaphors (a horizon, a timeline as the page) must stay readable without explanation; if the mockup needs a caption to be understood, simplify it.
