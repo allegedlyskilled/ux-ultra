@@ -77,6 +77,12 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 - Source: user correction
 - Check: before sending, ask whether a competitor could ship this layout unchanged. If yes, it's a refinement, not a concept.
 
+### 2026-11-28: meaning carried only by an outline
+- Seen: free time in a plan timeline was drawn as dashed outlined boxes with little or no text. The user asked whether they were meant to suggest filling the slot and called the UX confusing.
+- Rule: an empty or suggested slot is a labelled action ("Free 4:30 to 5:35, find something"), never style alone (dashed, outlined, tinted). Metaphors (a horizon, a timeline as the page) must stay readable without explanation; if the mockup needs a caption to be understood, simplify it.
+- Source: user correction
+- Check: cover the captions and ask what each element on the screen does. Anything you can't answer from the screen alone gets a label or goes.
+
 ### 2026-11-28: the user's word for a component is the spec
 - Seen: the user asked about the "card" (tap the entire card, actions on the card), and the agent kept drawing list rows inside one shared container. The user had to point out "you went with rows not cards".
 - Rule: when the user names a component ("card", "sheet", "tab"), build that component, even when a variant they liked looked different. If the two conflict, ask.
