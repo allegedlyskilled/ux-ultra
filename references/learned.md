@@ -84,6 +84,12 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 - Source: user correction (twice)
 - Check: point to three places on the first screen where the product says something it could only know about this user, right now. None of them may be an input box.
 
+### 2026-11-28: a pill badge to mark the smart thing
+- Seen: to show an item was suggested by the product, the agent put a small gradient pill label above its time. The user called it an "obvious AI tell for vibecoded websites". It's the eyebrow-label tell from tells.md, in its AI-feature costume.
+- Rule: don't label intelligence with a badge, chip or eyebrow ("Suggested", "AI pick", "For you"). Say it inside text that's already there ("5:00 PM, suggested"), and let the item's actions (Keep, Swap) and one restrained visual difference carry the rest.
+- Source: user correction
+- Check: delete every pill or eyebrow above a title. If the meaning is lost, put the word in the line below, not back in a pill.
+
 ### 2026-11-28: a highlighted item that breaks the list's alignment
 - Seen: a suggested item inside a list was wrapped in its own padded box, so its thumbnail and text started further in than the items around it. The user said it looked pushed in and out of place.
 - Rule: a highlighted or inserted item keeps the list's columns (same thumbnail edge, same text edge, same vertical rhythm). Set it apart with surface, border or colour. If it needs a box, extend the box outward with negative margins so its contents stay aligned.
