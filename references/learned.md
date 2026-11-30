@@ -223,3 +223,15 @@ Seeded 2026-11-17 from about 240 UI corrections the user made across several pro
 - Rule: offset an overlay by the measured height of the element it meets, not by a nearby spacer or a guess. Write the sum the height is made of in a comment.
 - Source: user correction
 - Check: in the browser, compare the overlay's getBoundingClientRect().bottom with the bar's top. They should be equal.
+
+### 2026-11-29: a label column beside a block of cards
+- Seen: a sketch put short group labels ("Morning", "Evening") in a narrow column to the left of each row of cards. The owner said it looks terrible.
+- Rule: a heading for a group of cards goes above the group, aligned with the first card's left edge, never in a column beside it. Side labels leave a ragged empty strip down the page and squeeze the cards.
+- Source: user correction
+- Check: no heading or label shares a horizontal band with the cards it names; the cards start at the content edge.
+
+### 2026-11-29: optional content that changes card heights in a row
+- Seen: one card in a grid row had an optional block (a reason line), so its neighbours showed an empty band. Pushing buttons to the bottom only moved the gap above the button ("now it just has empty space"); swapping the optional block for a required one (the tags) made cards inconsistent ("the tags are important").
+- Rule: in a row of cards, content that only some cards have must not take height in the body. Overlay it on the fixed-ratio media (a strip along the image's bottom edge) or give it a slot every card fills. Never drop required content to make room, and don't rely on margin-top: auto to hide a height difference. Keep names to one line in a row (ellipsis), since a wrapped title causes the same gap.
+- Source: user corrections (three in a row)
+- Check: in each row, the space between the last body element and the button is the same on every card (measure getBoundingClientRect), and every required element is present on every card.
