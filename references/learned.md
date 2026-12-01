@@ -35,3 +35,10 @@ The 34 entries recorded from 2026-11-17 to 2026-11-29 (seeded from about 240 UI 
 - Source: user correction (twice for the same component)
 - Check: the design file's component row names its source (path or link); if it doesn't, ask where the approved design is before building.
 - Check (animation): Tailwind v4's scale-*, rotate-* and translate-* utilities set the individual CSS properties, so a transition must list `scale`/`rotate`/`translate`, not `transform`; confirm with getComputedStyle that transitionProperty names the property the class changes.
+
+### 2026-11-30: a top bar that scrolls away
+- Seen: a site's top bar (logo, search, menu button) sat in normal flow, so on a long scrolling page it scrolled off and the menu and search were out of reach. The owner: "Why is the header/nav not sticky?? Come on".
+- Rule: on any page that scrolls, the top bar is sticky (position: sticky; top: 0) by default, on an opaque or mostly opaque page-coloured surface with a hairline or shadow under it. Overlays it opens (menus, popovers) render outside the sticky element, because the sticky bar's z-index makes a stacking context that would trap them under a page-wide scrim.
+- Why: the menu and search are the way around the site; scrolling back to the top to reach them is the first thing users notice.
+- Source: user correction
+- Check: scroll the page 1,000px+ and confirm the bar's getBoundingClientRect().top is 0; open each overlay from it and confirm elementFromPoint on the overlay returns the overlay, not the scrim.
