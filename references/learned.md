@@ -162,7 +162,14 @@ The 34 entries recorded from 2026-11-17 to 2026-11-29 (seeded from about 240 UI 
 
 ### 2026-12-03: uneven gaps between blocks in a text-grid UI
 - Seen: in one view, a title had a blank line under it but the input below it sat flush on the list, and a ruled title stopped well short of its trailing actions. The user called it poor spacing habits.
-- Rule: pick one gap unit and use it between every pair of blocks (title→content, field→list, section→section). A rule that ends in actions stops exactly one space before them. Before showing a view, walk its blocks top to bottom and check every gap is the same unit.
-- Why: in a monospace grid each missing or extra line stands out, and uneven gaps read as careless.
+- Rule: gaps follow grouping, not one uniform unit. A title and the control that belongs to it sit tight (no gap). Blocks inside one section get one gap. The end of a section gets a larger gap (two lines) before the next section's title. A rule that ends in actions stops exactly one space before them.
+- Why: in a monospace grid, spacing is the only grouping cue. Uniform gaps make a section's own control look like it belongs to the previous one, and they make section boundaries invisible.
+- Source: user correction (my first fix used uniform gaps, and the user corrected it to this hierarchy)
+- Check (rendered): for each vertical gap, ask "same group or new section?" Same group gets 0–1 lines; a new section gets 2.
+
+### 2026-12-03: an activity log that doesn't read as a log
+- Seen: a history of commands drawn as plain check-marked lines, with no time, no scope, and a multi-line entry spilling across rows, in an app where everything else is per-workspace. The user said it doesn't look like logs and isn't scoped.
+- Rule: a log has fixed columns: a timestamp, an outcome mark, then a single-line message (fold newlines into a visible marker). Any error goes on an indented line under its entry. Scope it the way the rest of the app is scoped, using the same picker, so it reads as that workspace's history.
+- Why: people scan logs by time and outcome. Unscoped entries from several places look like noise.
 - Source: user correction
-- Check (rendered): list each vertical gap in the view; all are the same; no rule leaves more than one space before its trailing action.
+- Check (rendered): every entry is one line with its time in the same column; switching the scope picker changes the list.
