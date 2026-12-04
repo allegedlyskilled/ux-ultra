@@ -121,6 +121,7 @@ The 34 entries recorded from 2026-11-17 to 2026-11-29 (seeded from about 240 UI 
 - Why: a field that looks like printed text isn't recognised as editable, and clipped text and actions look broken.
 - Source: user correction
 - Check (rendered): at the narrowest panel width, the field shows a typical entry in full without focus, no row action is clipped, and the hints are fully visible.
+- Seen again: the read view wrapped the text, but once focused the platform's own field showed only the start of each long line, beside its key hints. When a field can't soft-wrap, break the value into lines that fit before it reaches the field, check the field focused as well as unfocused, and give every filled field a clear control.
 
 ### 2026-12-03: a panel cluttered by repetition and equal-weight controls
 - Seen: a source-control panel repeated the same facts (the repo named twice, counts in a status line and again in section headings), gave four actions the same weight with key prefixes on each label, repeated a word-long row action down every row, and ran a long key-hint line; the user called it messy and cluttered.
@@ -156,3 +157,12 @@ The 34 entries recorded from 2026-11-17 to 2026-11-29 (seeded from about 240 UI 
 - Why: inconsistent sibling views read as unfinished, and the person shouldn't have to find each one.
 - Source: user question ("anything to clean up here?")
 - Check (rendered): open every tab after a style fix; each field, section title and primary action looks the same as in the view that was fixed.
+- Seen again, the other way: applying ruled section titles to a short list view (one titled section per two-line group) made it heavier, and a long list would have pushed later sections off screen. Section rules are for views with few, large groups. A list view gets one list under one plain title, with its actions on that title row, and a find-or-create field when the list can grow long.
+- Corrected later: that over-swung. Once the view had two lists, plain bold titles broke the app's section style and the user wanted it back. Keep the app's one section-title style for every titled group; fix heaviness by having fewer groups, not by switching title styles. Actions sit at the right end of the title's rule.
+
+### 2026-12-03: uneven gaps between blocks in a text-grid UI
+- Seen: in one view, a title had a blank line under it but the input below it sat flush on the list, and a ruled title stopped well short of its trailing actions. The user called it poor spacing habits.
+- Rule: pick one gap unit and use it between every pair of blocks (title→content, field→list, section→section). A rule that ends in actions stops exactly one space before them. Before showing a view, walk its blocks top to bottom and check every gap is the same unit.
+- Why: in a monospace grid each missing or extra line stands out, and uneven gaps read as careless.
+- Source: user correction
+- Check (rendered): list each vertical gap in the view; all are the same; no rule leaves more than one space before its trailing action.
