@@ -149,3 +149,10 @@ The 34 entries recorded from 2026-11-17 to 2026-11-29 (seeded from about 240 UI 
 - Why: people type without checking where the focus is, and a stray letter must never write history.
 - Source: user report
 - Check (rendered): with the panel focused, type an ordinary sentence; nothing in the repo or remote changes.
+
+### 2026-12-03: a fix that reached one view but not its siblings
+- Seen: after fixes to one tab (framed fields, section titles, a single action row), a sibling tab still had the old unframed "Label :" field, bold headings and a row of equal-weight actions that repeated ones available elsewhere. The user had to ask for each view's cleanup separately.
+- Rule: when a correction sets a pattern (field style, section titles, action weight), sweep every view for the same role in the same change, and remove actions that only repeat what another always-visible control or an automatic process already does.
+- Why: inconsistent sibling views read as unfinished, and the person shouldn't have to find each one.
+- Source: user question ("anything to clean up here?")
+- Check (rendered): open every tab after a style fix; each field, section title and primary action looks the same as in the view that was fixed.
